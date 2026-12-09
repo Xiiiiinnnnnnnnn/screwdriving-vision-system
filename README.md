@@ -27,6 +27,6 @@ A Windows Forms application that finds screws in camera images and reports their
 
 ## Try the inspection workflow
 
-Once the app builds and starts with the vendor runtimes, use the local image picker to load an image and the test button to exercise the detection and overlay. Connect the camera and PLC for the automatic workflow. For a different station, review the equipment settings in the [architecture notes](docs/architecture.md) before using live equipment.
+Once the app starts with the required vendor runtimes and a valid HALCON license, use the local image picker to open [sample 1](examples/sample-1.png) or [sample 2](examples/sample-2.png). Click the test button to run detection and view the overlay. Connect the camera and PLC for the automatic workflow. For a different station, review the equipment settings in the [architecture notes](docs/architecture.md) before using live equipment.
 
-The operator interface is in Chinese. Vendor binaries, device drivers, and a sample inspection image are not included.
+The operator interface is in Chinese. Vendor binaries and device drivers are not included.
